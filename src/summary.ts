@@ -17,5 +17,5 @@ export function summarize(reviews: readonly Review[]) {
     if (review.status === "approved") recoveredMinutes += review.minutes;
     if (review.status === "pending") pending.add(review.file);
   }
-  return { recoveredMinutes, pending: [...pending].sort() };
+  return { recoveredMinutes, pending: [...pending].sort((a, b) => Number(a > b) - Number(a < b)) };
 }
