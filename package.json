@@ -1,0 +1,8 @@
+{
+  "name": "debt-burndown-playground",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --experimental-test-coverage --test-coverage-include=src/summary.ts --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 tests/summary.test.mjs"
+  }
+}
